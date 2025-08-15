@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi 👋 , I’m 
 
-<!--
-**Syrxx/Syrxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ •   ∘₊✧   
+   _____                      •⭒
+  / ____|   🗲      (_)           
+ | (___  _   _ _ __ _ _ __   ___ 
+  \___ \| | | | '__| | '_ \ / _ \
+  ____) | |_| | |  | | | | |  __/
+ |_____/ \__, |_|  |_|_| |_|\___| 
+          __/ |                  
+ ⭒       |___/                  ˙✦
+    🗲
+───────────────── ୨୧ ────────────────
+                                  
+Master’s student in Electrical & Computer Engineering @ TUM.
+I build things people can feel (haptics), see (computer vision), and use (clean UX).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
